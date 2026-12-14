@@ -1,4 +1,6 @@
-package com.shortsactor.fakeplayer;
+from pathlib import Path
+
+source = r'''package com.shortsactor.fakeplayer;
 
 import com.mojang.authlib.GameProfile;
 import com.shortsactor.network.SyncActorsPayload;
@@ -507,7 +509,10 @@ public class ActorManager {
                     Vec3d hit = frame.hitPos != null ? frame.hitPos : Vec3d.ofCenter(frame.targetBlockPos);
                     Hand hand = frame.interactionHand != null ? frame.interactionHand : Hand.MAIN_HAND;
                     actor.interactionManager.interactBlock(
-                            actor, world, actor.getStackInHand(hand),
+                            actor,
+                            world,
+                            actor.getStackInHand(hand),
+                            hand,
                             new BlockHitResult(hit, frame.targetDirection, frame.targetBlockPos, false)
                     );
                 }
@@ -608,3 +613,8 @@ public class ActorManager {
         ));
     }
 }
+'''
+
+out = Path("/mnt/data/ActorManager.java")
+out.write_text(source, encoding="utf-8")
+print(f"Created {out} ({len(source.splitlines())} lines)")
