@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "shortsactor",
+  "version": "${version}",
+  "name": "ShortsActor",
+  "description": "Spawn real-behaving fake players, record their actions from their POV, and watch them perform from your own camera POV — built for Minecraft Shorts creators.",
+  "authors": [
+    "ShortsActor"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.shortsactor.ShortsActorMod"
+    ],
+    "client": [
+      "com.shortsactor.client.ShortsActorClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

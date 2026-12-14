@@ -1,0 +1,7 @@
+{
+  "category.shortsactor.main": "ShortsActor",
+  "key.shortsactor.open_gui": "Open Fake Player Studio",
+  "key.shortsactor.stop_recording": "Stop Recording (Return to POV)",
+  "key.shortsactor.play_all": "Play All Fake Players",
+  "key.shortsactor.stop_all": "Stop All Fake Players"
+}
